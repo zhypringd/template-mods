@@ -1,3 +1,4 @@
+
 #include <Geode/modify/PlayerObject.hpp>
 
 using namespace geode::prelude;
@@ -8,10 +9,13 @@ class $modify(MyPlayerObject, PlayerObject) {
 
         if (m_isDead) return;
 
-        bool disableOnBlocks = Mod::get()->getSettingValue<bool>("disable-block-spin");
-        int64_t speedLevel = Mod::get()->getSettingValue<int64_t>("spin-speed");
+        bool disableOnBlocks =
+            Mod::get()->getSettingValue<bool>("disable-block-spin");
 
-        // Skip the extra spin while grounded, if the user disabled that
+        int64_t speedLevel =
+            Mod::get()->getSettingValue<int64_t>("spin-speed");
+
+        // Stop extra spinning on blocks when enabled
         if (disableOnBlocks && m_isOnGround) {
             return;
         }
