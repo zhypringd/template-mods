@@ -1,13 +1,13 @@
-
 {
-    "geode": ">=5.0.0",
+    "geode": "6.1.0",
     "gd": {
         "win": "2.2091",
-        "android": "2.2091"
+        "android": "2.2091",
+        "mac": "2.2091"
     },
-    "id": "zepyro.legacycubespin",
-    "name": "Legacy Cube Spin",
     "version": "v1.0.0",
-    "developer": "Zepyro",
-    "description": "Restores continuous legacy-style cube rotation independently of FPS."
+    "id": "com.yourname.spinmod",
+    "name": "Always Spin",
+    "developer": "yourname",
+    "description": "Cube always spins, FPS independent"
 }
